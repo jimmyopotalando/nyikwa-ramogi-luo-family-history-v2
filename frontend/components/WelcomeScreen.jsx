@@ -63,7 +63,7 @@ const styles = {
     textAlign: "center",
     fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
     background:
-      "linear-gradient(to bottom, #fdf8ee, #f4eee3)",
+      "linear-gradient(135deg, #f8fbff, #dbeafe)",
   },
 
   heroCard: {
@@ -74,13 +74,13 @@ const styles = {
 
   title: {
     fontSize: "3rem",
-    color: "#5c3317",
+    color: "#1e40af",
     marginBottom: "0.5rem",
     fontWeight: "bold",
   },
 
   subtitle: {
-    color: "#8b4513",
+    color: "#2563eb",
     marginBottom: "1rem",
     fontWeight: "600",
   },
@@ -102,15 +102,17 @@ const styles = {
   banner: {
     maxWidth: "800px",
     margin: "2rem auto",
-    backgroundColor: "#fff8e8",
-    border: "1px solid #e7d8b1",
+    backgroundColor: "#ffffff",
+    border: "1px solid #bfdbfe",
     borderRadius: "12px",
     padding: "1.5rem",
-    boxShadow: "0 2px 8px rgba(0,0,0,0.08)",
+    boxShadow: "0 6px 18px rgba(37, 99, 235, 0.35)",
+    
+    
   },
 
   bannerTitle: {
-    color: "#5c3317",
+    color: "#1e40af",
     marginBottom: "0.8rem",
   },
 
@@ -132,21 +134,22 @@ const styles = {
     fontSize: "1.1rem",
     borderRadius: "10px",
     border: "none",
-    backgroundColor: "#8b4513",
+    backgroundColor: "#1d4ed8",
     color: "white",
     cursor: "pointer",
     width: "85%",
     maxWidth: "420px",
     fontWeight: "bold",
+    boxShadow: "0 6px 18px rgba(37, 99, 235, 0.35)",
   },
 
   buttonSecondary: {
     padding: "1rem 2rem",
     fontSize: "1.1rem",
     borderRadius: "10px",
-    border: "1px solid #8b4513",
+    border: "1px solid #2563eb",
     backgroundColor: "white",
-    color: "#8b4513",
+    color: "#2563eb",
     cursor: "pointer",
     width: "85%",
     maxWidth: "420px",
